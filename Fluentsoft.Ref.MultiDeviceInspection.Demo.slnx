@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Fluentsoft.Ref.MultiDeviceInspection.Demo.csproj" />
+  <Project Path="tests/Fluentsoft.Ref.MultiDeviceInspection.Demo.Tests.csproj" />
+</Solution>

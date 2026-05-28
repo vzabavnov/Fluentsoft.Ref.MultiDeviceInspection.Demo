@@ -1,0 +1,20 @@
+﻿// © 2026 Fluent Software Corporation. All rights reserved.
+// Author: Vadim Zabavnov (vzabavnov@fluentsoft.net)
+// 
+// This file is part of the Fluentsoft.Ref.MultiDeviceInspection.Demo.
+// The demo source code is provided for evaluation and demonstration purposes.
+// It depends on Fluentsoft demo packages and signed demo license files.
+// Production use of Fluentsoft demo packages is not permitted.
+// See LICENSE.txt for details.
+
+namespace Fluentsoft.Ref.MultiDeviceInspection.Demo;
+
+[Flags]
+public enum DeviceSampleFlags : byte
+{
+    None = 0,
+    Anomaly = 1,
+    LowConfidence = 2,
+    DeviceDrift = 4,
+    Reviewed = 8
+}
